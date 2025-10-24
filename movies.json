@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "rating": 9.3,
+    "availability": "in stock"
+  },
+  {
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "rating": 9.0,
+    "availability": "in stock"
+  },
+  {
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "rating": 8.8,
+    "availability": "out of stock"
+  },
+  {
+    "title": "Pulp Fiction",
+    "genre": "Crime",
+    "rating": 8.9,
+    "availability": "in stock"
+  },
+  {
+    "title": "Forrest Gump",
+    "genre": "Drama",
+    "rating": 8.8,
+    "availability": "in stock"
+  },
+  {
+    "title": "The Matrix",
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "availability": "out of stock"
+  }
+]
